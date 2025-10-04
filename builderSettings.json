@@ -1,0 +1,11 @@
+{
+  "connectionStringEnv": "DV_CONN",
+  "namespace": "uds.CRM.Model",
+  "outputDir": "models/Generated.Relationships",
+  "entities": ["account", "contact", "task"],
+  "generate": {
+    "oneToMany": true,
+    "manyToOne": true,
+    "manyToMany": true
+  }
+}
